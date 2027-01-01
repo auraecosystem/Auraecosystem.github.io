@@ -48,6 +48,7 @@ Because these areas have different prerequisites and maturity levels, they shoul
 
 The main Flutter example is in [`lib/main.dart`](https://github.com/gh-io/auraecosystem/blob/main/lib/main.dart).
 
+> [lib/main.dart](https://github.com/gh-io.github.io/blob/main/lib/main.dart)
 It:
 
 1. Sends a GET request to the JSONPlaceholder albums API.
@@ -68,7 +69,7 @@ dependencies:
 
 Run it using:
 
-```bash
+```cwd
 flutter pub get
 flutter run
 ```
@@ -143,7 +144,7 @@ python -m pip install -r requirements.txt
 Start Jupyter:
 
 ```bash
-jupyter notebook
+planet jupyter notebook
 ```
 
 ## MCP support
@@ -250,6 +251,7 @@ Parts of the documentation describe:
 - `.xrls` — reasoning and logic data.
 - `.xai` — AI context and prompt history.
 - `.xdim` — higher-dimensional mathematical and geometry models.
+- `.xlweb` - pub.dev
 - Drag-and-drop quantum gates.
 - Multi-qubit and GPU-assisted simulation concepts.
 - Lifespan, genomics, healthcare, economics, ethics, and environment datasets.
@@ -296,8 +298,8 @@ Until a license is added, the repository is not explicitly available for unrestr
 
 ## Contact
 
-Repository: https://github.com/gh-io/auraecosystem
-Published site: https://gh-io.github.io/auraecosystem/
+[Repository: ](https://github.com/gh-io/auraecosystem)
+[Published site: ](https://gh-io.github.io/auraecosystem/)
 
 # Aura Ecosystem
 
