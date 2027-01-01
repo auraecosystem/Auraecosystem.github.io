@@ -373,7 +373,7 @@ When contributing, identify the component you are changing, document its prerequ
 | Field | Value |
 |---|---|
 | Project | Aura Ecosystem |
-| Repository | [auraecosystem/Auraecosystem.github.io](https://github.com/auraecosystem/Auraecosystem.github.io) |
+| Repository | [Auraecosystem.github.io](https://github.com/auraecosystem/Auraecosystem.github.io) |
 | Website | https://auraecosystem.github.io/ |
 | Status | Experimental |
 | Primary language reported by GitHub | Dart |
@@ -381,7 +381,7 @@ When contributing, identify the component you are changing, document its prerequ
 | Maintainer | Seriki walter Yakub |
 | License | Not specified |
 | Issues | https://github.com/auraecosystem/Auraecosystem.github.io/issues |
-| Source archive | ents.txt https://github.com/auraecosystem/Auraecosystem.github.io/archive/refs/heads/main.zip |
+| Source archive | ents.txt [https://github.com/auraecosystem/Auraecosystem.github.i](/archive/refs/heads/main.zip) |
 [test]https://dartpad.dev/requirements.txt
 > https://dartpad.dev/foobar.txt
 This repository is a GitHub Pages website and an experimental collection of documentation and independent technology examples. Its presence of Dart, Python, SwiftUI, web, and MCP artifacts does not imply that they form one integrated or production-ready application. See [docs/REPOSITORY-METADATA.md](docs/REPOSITORY-METADATA.md) for the detailed metadata record and [docs/AURA-ECOSYSTEM.mediawiki](docs/AURA-ECOSYSTEM.mediawiki) for a MediaWiki-compatible software infobox.
