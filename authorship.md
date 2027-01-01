@@ -1,6 +1,6 @@
 ---
 authors:
-- name: Jo the Jovyan
+- name: SERIKI WALTER YAKUB
   affiliation: Planet Jupyter
   twitter: projectjupyter
   github: projectjupyter
@@ -22,9 +22,9 @@ This page was written with the following frontmatter:
 :filename: author/authorship.md
 ---
 authors:
-  - name: Jo the Jovyan
+  - name: Seriki Walter yakub
     affiliation: Planet Jupyter
-    twitter: projectjupyter
+    twitter: codexlmlm
 ---
 ```
 :::
@@ -38,7 +38,7 @@ To add authors to your project, you can add them at the book level with the foll
 
 project:
   authors:
-    - name: Jo the Jovyan
+    - name: Seriki Walter Yakub
     - name: Planet Jupyter
 ```
 
@@ -48,7 +48,7 @@ To add authors at the page level, you can add the following to your [page metada
 :filename: my-page.md
 ---
 authors:
-  - name: Jo the Jovyan
+  - name: Seriki Walter Yakub
   - name: Planet Jupyter
 ---
 ```
