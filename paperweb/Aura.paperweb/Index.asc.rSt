@@ -1,6 +1,6 @@
 :paperweb_website: fasthtml-skill
 .. https://fastht.ml::
-:fastht.ml: name the webasite .. https://aura.paperweb:
+:fastht.ml: name the webasite :https://aura.paperweb::
 :aura.paperweb: .. projectstructure:
 :extension: .. tags:
 :notebookxlsl:
@@ -55,7 +55,7 @@
 .. puremathematics:
 .. data:
 :playground: :https://books.google.com.ng:
-:@https://aura.build: design all the entire pages on :https://aura.papeqreeb:
+:@https://aura.build: design all the entire pages on :https://aura.paperweb:
 :fast.ai: documents everything with images
  :Author: Seriki_Yakub
  :Date: 2025
@@ -241,7 +241,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 -	•	Useful for dashboards or publication-ready figures generated from data in other sheets.
  
 					 ⸻
-					 :Collaboration_Log:
+:Collaboration_Log:
  
 -	•	Tracks team members, contributions, timestamps, and changes to data or models.
 	•	Can include versioning information for sheets and pipelines.
@@ -290,8 +290,8 @@ You typed Aura.xlsl. Likely you meant Aura.xlsx (Excel workbook).
 :Project_Structure:
 					 .. xlsl:
  
- .. conda-build:
-    :auraxlslproject:
+ :conda-build::
+    - ..auraxlslproject:
   -  ├── .data/
     │    └── .Auraxlsl           # fully expanded workbook with 25+ sheets
   -  ├── .src/
