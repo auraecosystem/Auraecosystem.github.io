@@ -1,0 +1,3 @@
+AccountingStorageTRES=gres/gpu,gres/shard
+GresTypes=gpu,shard
+NodeName=tux[1-16] Gres=gpu:2,shard:64
