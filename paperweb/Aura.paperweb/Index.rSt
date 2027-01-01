@@ -1,6 +1,9 @@
 :paperweb_website: :fasthtml-skill:  :index.html: :_site: .. pages:: .. https://fastht.ml::
-:fastht.ml: - name the webasite {aura.paperweb} :aura.paperweb: -> @codex ^D exec mirror the template implement on paperweb [aura.paperweb](https://aura.build)
-.. projectstructure: :extension: .. tags: :notebooks: :documentatins: :notebookxlsl:
+:fastht.ml: cmd - build the webasite pages and landing {aura.paperweb} :aura.paperweb: -> @codex ^D exec mirror the template implement on paperweb [aura.paperweb](https://aura.build)
+.. blog:
+.. projectstructure: 
+:extensions::
+.. tags: :notebooks: :documentatins: :notebookxlsl:
 :workbook: :imaage: :models: :hybrid: 
 :quantum:
 :model: 
