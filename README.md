@@ -6,7 +6,7 @@ Aura Ecosystem is an experimental, multidisciplinary repository combining docume
 
 > **Status:** Experimental. Several areas contain proposals or copied documentation, and some components are not yet integrated into a single buildable application.
 
-> **Project site:** https://gh-io.github.io/auraecosystem/
+> **Project site:** https://auraecosystem.github.io
 
 ## Overview
 
