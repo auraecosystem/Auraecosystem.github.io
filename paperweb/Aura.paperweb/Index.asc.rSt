@@ -444,14 +444,17 @@ You can download the full workbook here
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/a7b76ddc-6a1f-466b-9beb-e34224d76e74" />
 ---
 Performs a book search.
-[Try it now](https://developers.google.com/books/docs/v1/reference/volumes/list#try-it).
+> [Try it now](https://developers.google.com/books/docs/v1/reference/volumes/list#try-it).
 
 ## Request
 
 ##
 
-[HTTP.Request GET](https://www.googleapis.com/books/v1/volumes?q={aura.Xlsl})
+> [HTTP.Request GET](https://www.googleapis.com/books/v1/volumes?q={aura.Xlsl})
 
 https://huggingface/datasets?other=medical
 
-[aura.paperweb](https://www.googleapis.com/huggingface/datasets?r=Xlsl.paper.notebook.xlsl.model.lmlm.medical.niology.local.cs.ai.arxiv}src="https://huggingface.co/datasets/HelioAI/Helio1-Reasoning-50K-RU/embed/viewer/default/train")(https://www.googleapis.com/books/v1/volumes?q=%7Baura.xlslpaperwebworkbook%7D)
+> [aura.paperweb](https://www.googleapis.com/huggingface/datasets?r=Xlsl.paper.notebook.xlsl.model.lmlm.medical.niology.local.cs.ai.arxiv}src="https://huggingface.co/datasets/HelioAI/Helio1-Reasoning-50K-RU/embed/viewer/default/train")(https://www.googleapis.com/books/v1/volumes?q=%7Baura.xlslpaperwebworkbook%7D)
+
+:[`bash`]:
+Use HF Jobs to run batch inference with https://huggingface.co/Seriki/Web4app on the inputs in a mounted HF Bucket. Ask me which Bucket to use, then write the outputs back to it and keep each input ID. Run `hf jobs --help` first to learn the CLI.
