@@ -1,5 +1,5 @@
-:paperweb_website: 
-.. https://fastht.ml:
+:paperweb_website: fasthtml-skill
+.. https://fastht.ml::
 :fastht.ml: name the webasite .. https://aura.paperweb:
 :aura.paperweb: .. projectstructure:
 :extension: .. tags:
@@ -434,15 +434,15 @@ This brings Aura.xlsl to a total of sheets, making it a fully functional researc
 
 
 You can download the full workbook here
-:Aura_Full_Project.xlsl:
+.. Aura_Full_Project.xlsl::
 
-
+---
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/52ab2b56-b0b6-4a26-9871-6c3cf8cb53a7" />
-
+---
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/9853e362-7677-45d2-9a1b-a75437e07486" />
-
+---
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/a7b76ddc-6a1f-466b-9beb-e34224d76e74" />
-
+---
 Performs a book search.
 [Try it now](https://developers.google.com/books/docs/v1/reference/volumes/list#try-it).
 
