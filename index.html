@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Aura Ecosystem is an experimental research and engineering workspace spanning AI, scientific computing, developer tools, and web technologies.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aura Ecosystem — Research meets engineering">
+  <meta property="og:description" content="An experimental, multidisciplinary ecosystem for AI, scientific computing, developer tools, and the open web.">
+  <title>Aura Ecosystem — Research meets engineering</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--surface:#121a2d;--surface2:#17223a;--line:#293752;--text:#f4f7ff;--muted:#a9b6ce;--accent:#b9f36b;--accent2:#8de0c2;--max:1120px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a2c4c 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--accent);text-underline-offset:4px}
+    a:hover{color:#e0ffb5}
+    a:focus-visible{outline:3px solid var(--accent2);outline-offset:4px;border-radius:4px}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin-inline:auto}
+    header{border-bottom:1px solid var(--line);background:#0b1020d9}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;font-weight:750;letter-spacing:.02em}
+    .mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#0b1020;font-weight:900}
+    nav{display:flex;flex-wrap:wrap;gap:20px}
+    nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+    .hero{padding:96px 0 72px}
+    .eyebrow{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h1{max-width:850px;margin:18px 0;font-size:clamp(2.7rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.055em}
+    .lead{max-width:720px;color:var(--muted);font-size:clamp(1.08rem,2vw,1.3rem)}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .button{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid var(--line);border-radius:10px;color:var(--text);text-decoration:none;font-weight:700}
+    .button.primary{background:var(--accent);border-color:var(--accent);color:#101827}
+    .status{display:inline-flex;align-items:center;gap:8px;margin-top:26px;color:var(--muted);font-size:.9rem}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+    section{padding:58px 0;border-top:1px solid var(--line)}
+    h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.12;letter-spacing:-.035em;margin:0 0 14px}
+    .section-lead{max-width:700px;color:var(--muted);margin:0 0 28px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .card{padding:22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,var(--surface2),var(--surface))}
+    .card h3{margin:0 0 8px;font-size:1.08rem}
+    .card p{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+    .card a{font-weight:700}
+    .note{padding:20px 22px;border-left:3px solid var(--accent);background:#121a2d;border-radius:0 12px 12px 0;color:var(--muted)}
+    .note strong{color:var(--text)}
+    .links{display:flex;flex-wrap:wrap;gap:12px 22px}
+    footer{padding:34px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+    footer .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+    @media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.hero{padding:72px 0 56px}.nav{align-items:flex-start;padding:18px 0;flex-direction:column}nav{gap:14px}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,var(--max))}.grid{grid-template-columns:1fr}.hero{padding-top:58px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">A</span><span>Aura Ecosystem</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#mission">Mission</a><a href="#domains">Research domains</a><a href="#explore">Explore</a><a href="#status">Project status</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" style="border:0">
+      <div class="wrap">
+        <div class="eyebrow">Independent research · Experimental engineering</div>
+        <h1>Research meets engineering.</h1>
+        <p class="lead">Aura Ecosystem is a multidisciplinary workspace for exploring intelligent systems, scientific computing, developer infrastructure, and the open web. Ideas become documented experiments; experiments earn their way into dependable software.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/auraecosystem/Auraecosystem.github.io">Explore the repository</a>
+          <a class="button" href="docs/Architecture.md">Read the architecture</a>
+        </div>
+        <div class="status"><span class="dot" aria-hidden="true"></span> Experimental research ecosystem — active development</div>
+      </div>
+    </section>
+    <section id="mission">
+      <div class="wrap">
+        <div class="eyebrow">01 / Mission</div>
+        <h2>One ecosystem. Distinct, verifiable projects.</h2>
+        <p class="section-lead">The repository brings together independent workstreams without pretending they are already one integrated product. Each component should have a clear purpose, prerequisites, maturity level, and verification path.</p>
+        <div class="note"><strong>Engineering principle:</strong> distinguish implemented capabilities from prototypes, research proposals, imported references, and future plans. Documentation must never imply that an unimplemented feature is available.</div>
+      </div>
+    </section>
+    <section id="domains">
+      <div class="wrap">
+        <div class="eyebrow">02 / Research domains</div>
+        <h2>Connected by curiosity, separated by architecture.</h2>
+        <div class="grid">
+          <article class="card"><h3>AI & intelligent systems</h3><p>Model workflows, LLM research, agent interfaces, and experiments around machine intelligence.</p><a href="lmlm/">Explore LMLM materials →</a></article>
+          <article class="card"><h3>Scientific computing</h3><p>Notebooks, data analysis, simulation concepts, and multidisciplinary research notes.</p><a href="Notebook/">Browse notebooks →</a></article>
+          <article class="card"><h3>Developer infrastructure</h3><p>Tooling, automation, APIs, and engineering experiments across multiple languages.</p><a href="tools/dev/">Explore developer tools →</a></article>
+          <article class="card"><h3>Web & publishing</h3><p>Static web assets, browser experiments, documentation, and publishing workflows.</p><a href="web/">Explore web materials →</a></article>
+          <article class="card"><h3>MCP & interoperability</h3><p>Model Context Protocol configuration and interface experiments. Integrations remain subject to verification.</p><a href="Mcp/">Browse MCP materials →</a></article>
+          <article class="card"><h3>Research documentation</h3><p>Architecture notes, technical proposals, project records, and evolving specifications.</p><a href="docs/">Read documentation →</a></article>
+        </div>
+      </div>
+    </section>
+    <section id="explore">
+      <div class="wrap">
+        <div class="eyebrow">03 / Explore</div>
+        <h2>Start with the source.</h2>
+        <p class="section-lead">Use the repository and its documentation to inspect each experiment, its dependencies, and its current level of completion.</p>
+        <div class="links">
+          <a href="README.md">Project README</a>
+          <a href="docs/Architecture.md">Architecture notes</a>
+          <a href="docs/REPOSITORY-AUDIT.md">Repository audit</a>
+          <a href="docs/ROADMAP.md">Engineering roadmap</a>
+          <a href="SECURITY.md">Security policy</a>
+          <a href="https://github.com/auraecosystem/Auraecosystem.github.io/issues">Issues & discussions</a>
+        </div>
+      </div>
+    </section>
+    <section id="status">
+      <div class="wrap">
+        <div class="eyebrow">04 / Project status</div>
+        <h2>Experimental by design. Verified by evidence.</h2>
+        <p class="section-lead">This repository contains independent examples and proposals at different stages of maturity. It is not currently a single, release-ready application. Check the component documentation and automated checks before relying on any particular capability.</p>
+        <div class="note"><strong>Maintainer:</strong> Seriki walter Yakub. <strong>License:</strong> no license is currently declared; do not assume permission to reuse or redistribute repository content.</div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>© Aura Ecosystem · Experimental research and engineering</span><span><a href="https://github.com/auraecosystem/Auraecosystem.github.io">GitHub repository</a></span></div></footer>
+</body>
+</html>
