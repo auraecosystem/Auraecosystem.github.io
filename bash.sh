@@ -1,3 +1,5 @@
+agy plugin install flutter@antigravity-plugins-official
+foovar.txt
 git checkout -b add/requirements-and-notebook-ci
 
 # create requirements.txt with the content above
@@ -60,3 +62,5 @@ git add requirements.txt .github/workflows/notebook-ci.yml
 git commit -m "Add requirements.txt and notebook CI (execute notebook via nbconvert)"
 git push origin add/requirements-and-notebook-ci
 # then open a PR on GitHub from this branch to main
+sudo apt-get update -y && sudo apt-get upgrade -y
+sudo apt-get install -y curl git unzip xz-utils zip libglu1-mesa
