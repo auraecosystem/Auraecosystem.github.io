@@ -6,7 +6,7 @@ Aura Ecosystem is an experimental, multidisciplinary repository combining docume
 
 > **Status:** Experimental. Several areas contain proposals or copied documentation, and some components are not yet integrated into a single buildable application.
 
-**Project site:** https://gh-io.github.io/auraecosystem/
+> **Project site:** https://gh-io.github.io/auraecosystem/
 
 ## Overview
 
@@ -104,7 +104,7 @@ flutter test
 
 ## Python environment
 
-Python dependencies are listed in [`requirements.txt`](https://github.com/gh-io/auraecosystem/blob/main/requirements.txt).
+Python dependencies are listed in [`requirements.txt`](https://github.com/gh-io/auraecosystem/blob/main/foobar.txt).
 
 Included packages cover:
 
@@ -367,7 +367,7 @@ This is an experimental repository with multiple independent examples and propos
 ## Contributing
 
 When contributing, identify the component you are changing, document its prerequisites, and distinguish implemented behavior from proposals. Avoid committing secrets or deployment credentials.
-
+> https://docs.flutter.dev/install
 ## Repository metadata
 
 | Field | Value |
@@ -381,6 +381,7 @@ When contributing, identify the component you are changing, document its prerequ
 | Maintainer | Seriki walter Yakub |
 | License | Not specified |
 | Issues | https://github.com/auraecosystem/Auraecosystem.github.io/issues |
-| Source archive | https://github.com/auraecosystem/Auraecosystem.github.io/archive/refs/heads/main.zip |
-
+| Source archive | ents.txt https://github.com/auraecosystem/Auraecosystem.github.io/archive/refs/heads/main.zip |
+[test]https://dartpad.dev/requirements.txt
+> https://dartpad.dev/foobar.txt
 This repository is a GitHub Pages website and an experimental collection of documentation and independent technology examples. Its presence of Dart, Python, SwiftUI, web, and MCP artifacts does not imply that they form one integrated or production-ready application. See [docs/REPOSITORY-METADATA.md](docs/REPOSITORY-METADATA.md) for the detailed metadata record and [docs/AURA-ECOSYSTEM.mediawiki](docs/AURA-ECOSYSTEM.mediawiki) for a MediaWiki-compatible software infobox.
