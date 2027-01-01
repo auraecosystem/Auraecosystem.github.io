@@ -1,4 +1,4 @@
-:paperweb_website: :fasthtml-skill:  :index.html: :_site: .. pages:: .. https://fastht.ml::
+:paperweb_website: :fasthtml-skill:  :aura-diagram.html: :_site: .. pages:: .. https://fastht.ml::
 :fastht.ml: cmd - build the webasite pages and landing {aura.paperweb} :aura.paperweb: -> @codex ^D exec mirror the template implement on paperweb [aura.paperweb](https://aura.build)
 .. blog:
 .. projectstructure: 
@@ -55,7 +55,7 @@
 .. puremathematics:
 .. data:
 :playground: :books.google.com.ng: 
-:task: @codex ^D design all the entire pages on
+:task: .. @codex ^D: design all the entire pages on
 .. https://aura.paperweb::
 :fast.ai: documents everything with images
  :Author: Seriki_Yakub
@@ -69,28 +69,30 @@
 :doi:         -> {10.57967/hf/6674},
 :publisher:    -> {Aura / Hugging Face}
 :Auraxlslpaper: ->
-:Serai: ->
-:QuantumIDE: ->
-..
-Interactive drag-and-drop quantum circuit simulator with GPU-accelerated backend.
-:Features:                           
+:Serai: -> cmd -
+:QuantumIDE: -> cmd -
+:language: - en
+:license: cc-by-4.0
+:size_categories:
+- 10K<n<100K
+.. task_categories:
+- text-generation
+:tags:: - reasoning - chain-of-thought - code - synthetic - distillation - en - agentic - long-context - thinking - programmatic-reasoning - curriculum-learning
+:pretty_name:  Interactive drag-and-drop quantum circuit simulator with GPU-accelerated backend.
+:Features::                          
 - Drag-and-drop quantum gates (H, X, Y, Z, CNOT, TOFFOLI)
 - Multi-qubit circuit simulation
 - Real-time amplitude visualization
 - Save/load circuits as JSON
 - Batch GPU simulation support
 - Fractional/negative amplitude support (Aura math integration)
-
-:Installation:
+:Installation::
 git clone <[repo-url](https://github.com/Web4application/Aura_Full_Project.xlsl.git)>
 cd AuraQuantumIDE
 pip install -r requirements.txt
 uvicorn api.main:app --reload
 https://github.com/Web4application/Aura_Full_Project.xlsl.git
-
-
-:first-project: 
-
+:first-project:: 
 .. auraxlslproject:
     ├── :data:
     │    └── :Aura.xlsl:              .. your data hub: 
@@ -104,12 +106,9 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
     │    └── exploration.ipynb      .. experiments:
     ├── requirements.txt
     └── main.py                     # orchestrator script
-—————
-::                      
-
-.. aurxlslpaper:(https://github.com/Web4application/Aura_Full_Project.xlsl/tree/15c2f6180005733d51e16b816c0738a37bb0986a/AuraQuantum)(localhost.mobi/rss-feed/my-news/ace6114490bf69dae76498fe4dc2447b1b3ce415)
+—————             
+:aurxlslpaper::(https://github.com/Web4application/Aura_Full_Project.xlsl/tree/15c2f6180005733d51e16b816c0738a37bb0986a/AuraQuantum)(localhost.mobi/rss-feed/my-news/ace6114490bf69dae76498fe4dc2447b1b3ce415)
 .. AuraQuantumpaper: https://github.com/Web4application/Aura_Full_Project.xlsl/tree/15c2f6180005733d51e16b816c0738a37bb0986a/AuraQuantum/localhost.mobi/rss-feed/my-news/ace6114490bf69dae76498fe4dc2447b1b3ce415
-
 
 :.xlsl: —> Logic Spreadsheet (Core)
 .. Purpose:
@@ -155,7 +154,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 
 4. :.xrls: Reasoning Layer Spreadsheet
 
-:Purpose:
+:Purpose::
     Encodes logical reasoning in structured tabular form, bridging raw data and inference.
 :Structure:
     | Premise | Logical_Operator | Secondary_Premise | Conclusion | Truth_Value | Confidence (%) | Notes |
@@ -165,7 +164,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 	-	Embedding deductive reasoning into simulations.
 ⸻
 
-5. :.xai: 
+5. :.xai::
 					 .. AI: Enhanced Spreadsheet
 
  .. Purpose:
@@ -191,7 +190,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 | Model_ID | Dimension_Count | Geometry_Type | Transformation_Matrix | Tensor_Fields | Physical_Interpretation | Notes |
 ⸻
  
-:Rules:
+:Rules::
 	•	Must specify at least 3D baseline.
 	•	Higher-D transformations expressed via matrices or tensors.
 
@@ -213,7 +212,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
     	6.	.xdim = Higher dimensions → advanced teleportation and 
 
 					 ⸻
- 1.	:Ethics_Notes:
+ 1.	:Ethics_Notes::
  
     	• -	Tracks considerations around privacy, consent, data anonymization, and AI fairness.
 	    • -	Can store notes about potential biases in AI models or quantum simulations.
@@ -241,7 +240,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 -	•	Useful for dashboards or publication-ready figures generated from data in other sheets.
  
 					 ⸻
-:Collaboration_Log:
+:Collaboration_Log::
  
 -	•	Tracks team members, contributions, timestamps, and changes to data or models.
 	•	Can include versioning information for sheets and pipelines.
@@ -261,7 +260,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
     9.	| Deployment_dimensional | – endpoints, runtime configurations, API keys, server settings for 
 
 					 ⸻
-:Ai_quantum_workflows: 
+:Ai_quantum_workflows::
     | Advanced_Mathematics → | tensors, eigenvalues, PDEs, applied formulas. |
     | Physics_Experiments → | parameters for mechanics, thermodynamics, electromagnetism, quantum circuits. |
     | Reasoning_Problems → | logic puzzles, hypotheses, formal deductions, experimental design.| 
@@ -272,7 +271,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
     | Dual-format support ensures .xlsl branding while Python can read/write it as .xlsx.
 
 					 ⸻
-:All_layers_interconnect: 
+:All_layers_interconnect::
 AI can pull  features from lifespan or environment data, quantum simulations can optimize interventions, and analytics can feed visualizations automatically.
 	•	Project management and collaboration are integrated, ensuring reproducibility, ethics tracking, and versioning.
 	•	STEM research is fully supported:    mathematical models, physics parameters, reasoning experiments, and genomics data are all accessible in one system. |
@@ -287,11 +286,11 @@ You typed Aura.xlsl. Likely you meant Aura.xlsx (Excel workbook).
 	•	.csv → Comma-separated values
 
 					 ⸻
-:Project_Structure:
+:Project_Structure::
 					 .. xlsl:
  
  :conda-build::
-    - ..auraxlslproject:
+    - auraxlslproject
   -  ├── .data/
     │    └── .Auraxlsl           # fully expanded workbook with 25+ sheets
   -  ├── .src/
@@ -310,14 +309,14 @@ You typed Aura.xlsl. Likely you meant Aura.xlsx (Excel workbook).
 
  ————
 
-:Features:
+:Features::
 
 •	Loads and saves Aura.xlsl while internally using .xlsx compatibility.
  Contains all previously created
  
 .. spreadsheets: 
 
-:Overview:
+:Overview::
 ..					 | Data | AI Input | Quantum Input | Results |
 	
 | LifespanData | AI Modeling, Quantum_Optimization, Environment Factors, Clinical Trials, Genomic |
@@ -344,25 +343,25 @@ lifespan analytics. Modular, ready for expansion and collaboration.
 
 Yes. We can add all of these layers now, making Aura.xlsx/.xlsl a fully integrated, multidisciplinary research hub. Each sheet will be structured to support both data storage and computational workflows, while remaining fully compatible with Python and Excel.
 
-:Implementation: plan for new sheets
+.. Implementation: plan for new sheets
 
-1.	:Ethics_Notes: 
+1.	:Ethics_Notes::
 Tracks privacy, consent, bias, and fairness considerations.
 	Can store annotations for AI and quantum experiments.
-	2.	:Economics: Records intervention costs, resource allocation, projected ROI, and notes for each trial or scenario.
-	:Simulation_Scenarios:
+	2.	:Economics:: Records intervention costs, resource allocation, projected ROI, and notes for each trial or scenario.
+	:Simulation_Scenarios::
 	Holds parameters for “what-if” experiments across diet, drugs, stress, and environmental conditions.
 	•	Supports direct integration with AI or quantum workflows.
-	4.	:Visualization_Config:
+	4.	:Visualization_Config::
 	•	Defines chart types, axes, thresholds, and color schemes.
 	•	Supports automated plotting from Python scripts for reproducibility.
-	5.	:Collaboration_Log:
+	5.	:Collaboration_Log::
 	•	Logs contributors, tasks, changes, timestamps, and versioning information.
 	•	Useful for multi-researcher projects and audit trails.
-	6.	:Deployment:
+	6.	:Deployment::
 	•	Stores endpoint URLs, API keys, runtime environments, and configuration notes for AI models and quantum simulations.
 	:Facilitates_transitioning: from experimentation to production-ready workflows.
-Optional advanced sheets:
+Optional advanced sheets::
 	:Advanced_Mathematics: → tensors, matrices, PDEs, applied formulas.
 	•	:Physics_Experiments: → mechanics, thermodynamics, electromagnetism, quantum parameters.
 	•	:Reasoning_Problems: → formal logic problems, experimental design, hypotheses.
@@ -372,7 +371,7 @@ Optional advanced sheets:
 	•	:AI_Results_Log: → historical model outputs, metrics, and predictions.
 .. Outcome:
 		
-:Dual_format_support: 
+:Dual_format_support::
 		retain .xlsl branding while Python reads/writes as .xlsx
 		
 	-	Interconnected_sheets: AI models can draw features from lifespan, genomics, or environment data; quantum simulations can optimize experimental parameters.
@@ -380,7 +379,7 @@ Optional advanced sheets:
 	-	STEM research support: mathematics, physics, reasoning, genomics, and healthcare analytics are all accessible within one system.
 ⸻
 
-:Implementation: plan for new sheets
+:Implementation:: plan for new sheets
 					 
 .. Ethics_Notes:
 	•	Tracks privacy, consent, bias, and fairness considerations.
@@ -415,7 +414,10 @@ Optional advanced sheets:
 	•	Dual-format support: retain .xlsl branding while Python reads/writes as .xlsx.
 	•	:Interconnected: sheets: AI models can draw features from lifespan, genomics, or environment data; quantum simulations can optimize experimental parameters.
 	•	:Project_management: collaboration logs, ethics notes, and deployment configs are integrated.
-	•	:STEM:research support: mathematics, physics, reasoning, genomics, and healthcare analytics are all accessible within one system.
+	
+	:STEM::
+	
+	.. research support: mathematics, physics, reasoning, genomics, and healthcare analytics are all accessible within one system.
 ::
 
 • This structure turns Aura into a complete, scalable research ecosystem, capable of supporting AI, quantum computing, lifespan analysis, applied STEM research, simulations, visualizations, and project governance in one unified workbook.
@@ -427,7 +429,7 @@ The expanded Aura project workbook is now ready with all new sheets for a comple
 	.. Physics_Experiments: -> mechanics, thermodynamics, electromagnetism, quantum circuits
 	.. Reasoning_Problems: -> logic puzzles, hypotheses, experimental design
 	•	.. Genomics_Deep: –> gene variants, effects, notes
-	.. Healthcare_Analytics: –> survival rates, hazard ratios, population studies
+	.. Healthcare_Analytics:: –> survival rates, hazard ratios, population studies
 	•	.. Environment_Scenarios: –> pollution, lifestyle, expected impacts
 	•	.. AI_Results_Log: –> model results, datasets, metrics, notes
 This brings Aura.xlsl to a total of sheets, making it a fully functional research and project hub supporting AI, quantum computing, lifespan studies, applied STEM research, ethics, economics, simulations, visualization, collaboration, and deployment.
@@ -443,18 +445,15 @@ You can download the full workbook here
 ---
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/a7b76ddc-6a1f-466b-9beb-e34224d76e74" />
 ---
-Performs a book search.
+:Performs a book search::
 > [Try it now](https://developers.google.com/books/docs/v1/reference/volumes/list#try-it).
 
-## Request
-
-##
-
+ :Request::
 > [HTTP.Request GET](https://www.googleapis.com/books/v1/volumes?q={aura.Xlsl})
 
-https://huggingface/datasets?other=medical
+:https://huggingface/datasets?other=medical::
 
 > [aura.paperweb](https://www.googleapis.com/huggingface/datasets?r=Xlsl.paper.notebook.xlsl.model.lmlm.medical.niology.local.cs.ai.arxiv}src="https://huggingface.co/datasets/HelioAI/Helio1-Reasoning-50K-RU/embed/viewer/default/train")(https://www.googleapis.com/books/v1/volumes?q=%7Baura.xlslpaperwebworkbook%7D)
 
-:[`bash`]:
+:[`bash`]::
 Use HF Jobs to run batch inference with https://huggingface.co/Seriki/Web4app on the inputs in a mounted HF Bucket. Ask me which Bucket to use, then write the outputs back to it and keep each input ID. Run `hf jobs --help` first to learn the CLI.
