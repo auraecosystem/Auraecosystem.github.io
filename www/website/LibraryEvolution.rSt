@@ -104,7 +104,8 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
     │    └── exploration.ipynb      .. experiments:
     ├── requirements.txt
     └── main.py                     # orchestrator script
-—————::                      
+—————
+::                      
 
 .. aurxlslpaper:(https://github.com/Web4application/Aura_Full_Project.xlsl/tree/15c2f6180005733d51e16b816c0738a37bb0986a/AuraQuantum)(localhost.mobi/rss-feed/my-news/ace6114490bf69dae76498fe4dc2447b1b3ce415)
 .. AuraQuantumpaper: https://github.com/Web4application/Aura_Full_Project.xlsl/tree/15c2f6180005733d51e16b816c0738a37bb0986a/AuraQuantum/localhost.mobi/rss-feed/my-news/ace6114490bf69dae76498fe4dc2447b1b3ce415
