@@ -10,7 +10,7 @@ packages are available in each installer, organized by operating system.
 <Update label="Miniconda 26.1.1-1" description="Mar 04, 2026">
   **Available Python versions:** 3.13.12, 3.12.12, 3.11.14, 3.10.19
 
-  ## User-facing changes
+  # User-facing changes
 
   * conda has been updated to [v26.1.1](https://github.com/conda/conda/releases/tag/26.11.1). See the [conda blog post](https://conda.org/blog/2026-02-03-january-releases) for highlights about this release.
   * Added CPU architecture checks for macOS `.pkg` and `.sh` installers. Attempting to install a macOS installer onto an Intel macOS will lead to an error at the beginning of the installation.
