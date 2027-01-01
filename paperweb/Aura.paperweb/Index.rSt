@@ -2,30 +2,26 @@
 :fastht.ml: cmd - build the webasite pages and landing {aura.paperweb} :aura.paperweb: -> @codex ^D exec mirror the template implement on paperweb [aura.paperweb](https://aura.build)
 .. blog:
 .. projectstructure: 
-:extensions::
-.. tags: :notebooks: :documentatins: :notebookxlsl:
-:workbook: :imaage: :models: :hybrid: 
-:quantum:
-:model: 
-:sentence: .. similarity:
+:extensions:: :.xlweb: : : : :tags: :notebooks: :documentatins: :notebookxlsl:
+:workbook: :imaage: :models: :hybrid: :quantum: 
+:LMLM:: .. LOCAL MULTILINGUAL LINEAR MODEL::
+:sentence: :similarity: :functions: :task: :architecture: :BUILD-UP: :dicumentations: 
+:models::
 .. text-generation:
 .. image-to-3d:
 .. audio-classification:
-:aura.Xlsl:
+:aura.Xlsl::
 .. science:
-.. code:
+.. coding:
 .. medical:
 .. not-for-all-audiences:
 .. chemistry
 .. biology:
 .. synthetic:
-.. agent:
-.. pretty_name: ..paperweb: 
-:quantumpaper:
-.. image_categories:
-:100B<n<1T:
-.. task_categories:
-:paperweb:
+.. model-agent:
+.. pretty_name: :paperweb: :xlsl: :quantumpaper:
+.. image_categories: :100B<n<1T:
+.. task_categories: :paperweb::
 .. fill-mask:
 .. text-classification:
 .. table-question-answering:
@@ -41,20 +37,18 @@
 .. image-to-text:
 .. unconditional-image-generation:
 .. video-classification:
-:reinforcement-learning:
+:reinforcement-learning::
       :depth-estimation:
     :license: creativeml-openrail-m
 .. language: eng
-:paper: 
+:paper::
 :scientific_paper:
-:paperweb: .. https://books.google.com.ng: .. xtend:
-:workbook: 
-:quantum: 
+:paperweb:: :website:: .. https://books.google.com.ng: .. xtend:: :workbook: :quantum: 
 .. teleportation: 
 .. qubits: 
 .. puremathematics:
 .. data:
-:playground: :books.google.com.ng: 
+:playground:: :books.google.com.ng: 
 :task: .. @codex ^D: design all the entire pages on
 .. https://aura.paperweb::
 :fast.ai: documents everything with images
