@@ -1,8 +1,13 @@
-import 'package:http/http.dart' as http;
+// Copyright (c) 2026, the Dart project authors. Please see the AUTHORS file
+// for details. All rights reserved. Use of this source code is governed by a
+// BSD-style license that can be found in the LICENSE file.
 
-var url = Uri.https('dartpad.dev', 'whatsit/create');
-var response = await http.post(url, body: {'name': 'doodle', 'color': 'blue'});
-print('Response status: ${response.statusCode}');
-print('Response body: ${response.body}');
+import 'package:material_ui/material_ui.dart';
 
-print(await http.read(Uri.https('dartpad.dev', 'foobar.txt')));
+void main() {
+  runApp(
+    const MaterialApp(
+      home: Scaffold(body: Center(child: Text('Hello, Flutter!'))),
+    ),
+  );
+}
