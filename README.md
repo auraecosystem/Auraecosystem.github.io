@@ -298,7 +298,9 @@ Until a license is added, the repository is not explicitly available for unrestr
 
 ## Contact
 
-[Repository: ](https://github.com/gh-io/auraecosystem)
+>> [Repository: ](https://github.com/gh-io/auraecosystem)
+—-
+>> 
 [Published site: ](https://gh-io.github.io/auraecosystem/)
 
 # Aura Ecosystem
