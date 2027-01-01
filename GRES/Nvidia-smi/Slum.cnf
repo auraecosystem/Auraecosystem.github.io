@@ -53,4 +53,23 @@ NodeName=tux[0-7] Name=bandwidth Type=lustre Count=4G Flags=CountOnly
 ##################################################################
 Name=gpu File=/dev/nvidia0 Flags=env_uuid       UUID=GPU-8932f937-d72c-4106-c12f-20bd9faed9f6
 Name=gpu File=/dev/nvidia1 Flags=env_uuid       UUID=GPU-4ae6da5f-3a1b-49c7-9f2d-0c1e77ab3d10
- 
+## Example 1 of gres.conf
+# Configure four GPUs (with Sharding)
+AutoDetect=nvml
+Name=gpu Type=gp100 File=/dev/nvidia0 Cores=0,1
+Name=gpu Type=gp100 File=/dev/nvidia1 Cores=0,1
+Name=gpu Type=p6000 File=/dev/nvidia2 Cores=2,3
+Name=gpu Type=p6000 File=/dev/nvidia3 Cores=2,3
+# Set gres/shard Count value to 8 on each of the 4 available GPUs
+Name=shard Count=32
+# Example 2 of gres.conf
+# Configure four different GPU types (with Sharding)
+AutoDetect=nvml
+Name=gpu Type=gtx1080 File=/dev/nvidia0 Cores=0,1
+Name=gpu Type=gtx1070 File=/dev/nvidia1 Cores=0,1
+Name=gpu Type=gtx1060 File=/dev/nvidia2 Cores=2,3
+Name=gpu Type=gtx1050 File=/dev/nvidia3 Cores=2,3
+Name=shard Count=8    File=/dev/nvidia0
+Name=shard Count=8    File=/dev/nvidia1
+Name=shard Count=8    File=/dev/nvidia2
+Name=shard Count=8    File=/dev/nvidia3
