@@ -102,9 +102,9 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
     └── main.py                     # orchestrator script
 —————             
 :aurxlslpaper::(https://github.com/Web4application/Aura_Full_Project.xlsl/tree/15c2f6180005733d51e16b816c0738a37bb0986a/AuraQuantum)(localhost.mobi/rss-feed/my-news/ace6114490bf69dae76498fe4dc2447b1b3ce415)
-.. AuraQuantumpaper: https://github.com/Web4application/Aura_Full_Project.xlsl/tree/15c2f6180005733d51e16b816c0738a37bb0986a/AuraQuantum/localhost.mobi/rss-feed/my-news/ace6114490bf69dae76498fe4dc2447b1b3ce415
+.. AuraQuantumpaper:: https://github.com/Web4application/Aura_Full_Project.xlsl/tree/15c2f6180005733d51e16b816c0738a37bb0986a/AuraQuantum/localhost.mobi/rss-feed/my-news/ace6114490bf69dae76498fe4dc2447b1b3ce415
 
-:.xlsl: —> Logic Spreadsheet (Core)
+:.xlsl:: —> Logic Spreadsheet (Core)
 .. Purpose:
     | A structured, Excel-compatible file format designed as the hub for mathematics, physics, reasoning, and simulation data. |
 .. Structure:
@@ -118,7 +118,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 	..	STEM modeling and theoretical experimentation.
 	..	Foundation for linking with other Aura 
 
-.. extensions:
+.. extensions::
 
 :![aura_diagram.png](https://huggingface.co/datasets/Seriki/Aura.Xlsl/raw/main/assets/aura_diadram.html)
 .. :
@@ -135,7 +135,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 	•	Teleportation experiment modeling.
 ⸻
 
-3. :.xsim: -> Simulation Spreadsheet
+3. :.xsim:: -> Simulation Spreadsheet
 
 .. Purpose:
     Dedicated container for applied simulations across physics, math, and multi-disciplinary problems.
@@ -172,7 +172,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 	•	Research reproducibility: all AI reasoning embedded with data.
 ⸻
 
-6. :.xdim:
+6. :.xdim::
 7. ..Dimensional: Models File
 
 - Purpose_
@@ -202,9 +202,10 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 	   2.	.xqsl = Quantum extension → state transfer, entanglement, teleportation.
 	   3.	.xsim = Simulation → runs applied case studies.
      	4.	.xrls = Logic → validates reasoning and inferences.
-	   5.	.xai = AI-enhanced → keeps reasoning memory and context.
+	   5.	.xlai = AI-enhanced → keeps reasoning memory and context.
     	6.	.xdim = Higher dimensions → advanced teleportation and 
-
+		7. xlweb = 
+		etc.
 					 ⸻
  1.	:Ethics_Notes::
  
@@ -213,7 +214,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
       	• -	Useful for documenting decisions to comply with research ethics or regulatory standards.
   2. 
 
-					 ⸻					 :Economics_Records:
+					 ⸻					 :Economics_Records::
   
 	•	Records costs of interventions, treatments, or experiments.
 	•	Can calculate cost-benefit analyses or ROI for clinical trials, lifespan interventions, or quantum computing experiments.
@@ -246,7 +247,7 @@ https://github.com/Web4application/Aura_Full_Project.xlsl.git
 ## expansion: 
 
 					 ⸻
-.. notebooksxlsl:
+:notebooksxlsl::
     1.	| Ethics_Notes | -  privacy, -  bias | - fairness | - consent | - logs | - Economics - -spreadsheet | – intervention | costs - resource | allocation - | - ROI calculations |
     6.	| Simulation_Scenarios | – “what-if” experiments for diet, drugs, stress, or environmental factors.
     7.	| Visualization_Config | – chart types, axes, thresholds, color schemes for automated plotting.
@@ -272,7 +273,7 @@ AI can pull  features from lifespan or environment data, quantum simulations can
 You typed Aura.xlsl. Likely you meant Aura.xlsx (Excel workbook).
 
 					 ⸻
-:.xlsl:
+:.xlsl::
 					 is not a part of Microsoft Excel extension. Excel only recognizes formats like:
 	•	.xlsx → Standard workbook
 	•	.xls → Legacy workbook (Excel 97–2003)
@@ -280,9 +281,9 @@ You typed Aura.xlsl. Likely you meant Aura.xlsx (Excel workbook).
 	•	.csv → Comma-separated values
 
 					 ⸻
-:Project_Structure::
-					 .. xlsl:
- 
+:Project_Structure:
+					
+.. xlsl::
  :conda-build::
     - auraxlslproject
   -  ├── .data/
@@ -337,9 +338,9 @@ lifespan analytics. Modular, ready for expansion and collaboration.
 
 Yes. We can add all of these layers now, making Aura.xlsx/.xlsl a fully integrated, multidisciplinary research hub. Each sheet will be structured to support both data storage and computational workflows, while remaining fully compatible with Python and Excel.
 
-.. Implementation: plan for new sheets
+.. Implementation: plan for new sheets::
 
-1.	:Ethics_Notes::
+1.	:Ethics_Notes:
 Tracks privacy, consent, bias, and fairness considerations.
 	Can store annotations for AI and quantum experiments.
 	2.	:Economics:: Records intervention costs, resource allocation, projected ROI, and notes for each trial or scenario.
@@ -375,14 +376,14 @@ Optional advanced sheets::
 
 :Implementation:: plan for new sheets
 					 
-.. Ethics_Notes:
+.. Ethics_Notes::
 	•	Tracks privacy, consent, bias, and fairness considerations.
 ::	
 					 Can store annotations for AI and quantum experiments.
-	2.	.. Economics:
+	2.	.. Economics::
 	•	Records intervention costs, resource allocation, projected ROI, and notes for each trial or scenario.
 					 
-	3.	.. Simulation_Scenarios:
+	3.	.. Simulation_Scenarios::
 	•	Holds parameters for “what-if” experiments across diet, drugs, stress, and environmental conditions.
 	•	.. Supports: direct integration with AI or quantum workflows.
 	4.	.. Visualization_Config:
@@ -415,7 +416,8 @@ Optional advanced sheets::
 ::
 
 • This structure turns Aura into a complete, scalable research ecosystem, capable of supporting AI, quantum computing, lifespan analysis, applied STEM research, simulations, visualizations, and project governance in one unified workbook.
-:auraxlslproject:
+
+.. auraxlslproject::
 
 The expanded Aura project workbook is now ready with all new sheets for a complete multidisciplinary hub. It includes:
 	
