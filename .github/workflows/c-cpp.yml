@@ -5,19 +5,33 @@ on:
     branches: [ "main" ]
   pull_request:
     branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
-
     runs-on: ubuntu-latest
-
     steps:
-    - uses: actions/checkout@v4
-    - name: configure
-      run: ./configure
-    - name: make
-      run: make
-    - name: make check
-      run: make check
-    - name: make distcheck
-      run: make distcheck
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Explain skipped root C/C++ checks
+        if: hashFiles('configure') == ''
+        run: echo "No root Autotools configure script exists. Add a component-specific build workflow when a C/C++ package is established."
+
+      - name: Configure
+        if: hashFiles('configure') != ''
+        run: ./configure
+
+      - name: Build
+        if: hashFiles('configure') != ''
+        run: make
+
+      - name: Test
+        if: hashFiles('configure') != ''
+        run: make check
+
+      - name: Distribution check
+        if: hashFiles('configure') != ''
+        run: make distcheck

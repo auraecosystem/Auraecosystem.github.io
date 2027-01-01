@@ -1,6 +1,3 @@
-# This workflow will build a Swift project
-# For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-swift
-
 name: Swift
 
 on:
@@ -8,15 +5,25 @@ on:
     branches: [ "main" ]
   pull_request:
     branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
-
     runs-on: macos-latest
-
     steps:
-    - uses: actions/checkout@v4
-    - name: Build
-      run: swift build -v
-    - name: Run tests
-      run: swift test -v
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Explain skipped root Swift checks
+        if: hashFiles('Package.swift') == ''
+        run: echo "No root Package.swift exists. Swift sources are currently standalone experiments, not a root Swift package."
+
+      - name: Build
+        if: hashFiles('Package.swift') != ''
+        run: swift build -v
+
+      - name: Run tests
+        if: hashFiles('Package.swift') != ''
+        run: swift test -v
