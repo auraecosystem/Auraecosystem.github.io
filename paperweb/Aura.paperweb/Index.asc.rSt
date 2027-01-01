@@ -1,7 +1,8 @@
-:paperweb_website: fasthtml-skill
+:paperweb_website: fasthtml-skill 
 .. https://fastht.ml::
 :fastht.ml: name the webasite :https://aura.paperweb::
-:aura.paperweb: .. projectstructure:
+:aura.paperweb: -> https://aura.build:  
+.. projectstructure:
 :extension: .. tags:
 :notebookxlsl:
 :quantum:
@@ -46,16 +47,16 @@
 .. language: eng
 :paper: 
 :scientific_paper:
-:paperweb: .. https://books.google.com.ng:
-.. xtend:
+:paperweb: .. https://books.google.com.ng: .. xtend:
 :workbook: 
 :quantum: 
 .. teleportation: 
 .. qubits: 
 .. puremathematics:
 .. data:
-:playground: :https://books.google.com.ng:
-:@https://aura.build: design all the entire pages on :https://aura.paperweb:
+:playground: :books.google.com.ng: 
+:task: @codex ^D design all the entire pages on
+.. https://aura.paperweb::
 :fast.ai: documents everything with images
  :Author: Seriki_Yakub
  :Date: 2025
@@ -70,9 +71,8 @@
 :Auraxlslpaper: ->
 :Serai: ->
 :QuantumIDE: ->
-.. :
+..
 Interactive drag-and-drop quantum circuit simulator with GPU-accelerated backend.
-
 :Features:                           
 - Drag-and-drop quantum gates (H, X, Y, Z, CNOT, TOFFOLI)
 - Multi-qubit circuit simulation
